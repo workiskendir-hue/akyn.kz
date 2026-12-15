@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://akyn.kz/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://akyn.kz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://akyn.kz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akyn.kz/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://akyn.kz/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akyn.kz/"/>
+  </url>
+  <url>
+    <loc>https://akyn.kz/ru/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://akyn.kz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://akyn.kz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akyn.kz/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://akyn.kz/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akyn.kz/"/>
+  </url>
+  <url>
+    <loc>https://akyn.kz/en/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://akyn.kz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://akyn.kz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akyn.kz/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://akyn.kz/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akyn.kz/"/>
+  </url>
+  <url>
+    <loc>https://akyn.kz/tr/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="kk" href="https://akyn.kz/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://akyn.kz/ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://akyn.kz/en/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://akyn.kz/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://akyn.kz/"/>
+  </url>
+</urlset>
