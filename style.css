@@ -471,6 +471,7 @@ h1,h2,h3,p{margin:0}
 .fulllist summary svg{width:20px;height:20px;fill:none;stroke:var(--gold);stroke-width:1.8;transition:transform .3s}
 .fulllist[open] summary svg{transform:rotate(180deg)}
 .fulllist .block{padding:8px 0 32px}
+.fl-h{min-height:56px;display:flex;align-items:center;font-size:var(--fs-body);font-weight:500;color:var(--ink);margin:0}
 .tr{margin:10px 0 0;font-size:var(--fs-sm);line-height:1.55;color:var(--ink-3);font-weight:400}
 .epi .tr{font-size:var(--fs-body);margin-top:12px}
 .vtr{margin-top:14px}
